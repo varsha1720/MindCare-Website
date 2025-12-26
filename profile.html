@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h2>Your Profile</h2>
+</header>
+
+<div class="container">
+
+    <!-- PROFILE SUMMARY -->
+    <div class="profile-card">
+        <div class="avatar">👤</div>
+        <h3>Student Name</h3>
+        <p>student@email.com</p>
+    </div>
+
+    <!-- BASIC DETAILS -->
+    <label>Full Name</label>
+    <input type="text" value="Student Name">
+
+    <label>Email</label>
+    <input type="email" value="student@email.com">
+
+    <label>College / University</label>
+    <input type="text" value="Your College Name">
+
+    <!-- EMERGENCY CONTACT -->
+    <label>Emergency Contact</label>
+    <input type="tel" placeholder="Parent / Friend Phone Number">
+
+    <!-- PREFERENCES -->
+    <label>Preferred Support Type</label>
+    <select>
+        <option>Self-Help Resources</option>
+        <option>Therapy Sessions</option>
+        <option>Peer Support Groups</option>
+    </select>
+
+    <!-- ABOUT -->
+    <label>About You</label>
+    <textarea rows="3" placeholder="Write something about yourself..."></textarea>
+
+    <!-- SETTINGS -->
+    <div class="settings">
+        <label>
+            <input type="checkbox" checked>
+            Enable Mental Health Tips Notifications
+        </label>
+    </div>
+
+    <button onclick="saveProfile()">Save Profile</button>
+
+    <p id="profileMsg"></p>
+
+    <a href="dashboard.html" class="btn">⬅ Back to Dashboard</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

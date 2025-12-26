@@ -1,0 +1,251 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#74ebd5,#acb6e5);
+}
+
+/* Welcome */
+.welcome {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-box {
+    text-align: center;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #333;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Pages */
+.container {
+    background: white;
+    margin: 40px auto;
+    padding: 25px;
+    max-width: 400px;
+    border-radius: 15px;
+}
+
+label {
+    margin-top: 10px;
+    display: block;
+}
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: none;
+}
+
+.header {
+    background: #4a6fa5;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.nav {
+    display: flex;
+    background: #2c3e50;
+}
+
+.nav button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: none;
+    color: white;
+}
+
+.section {
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+.dashboard {
+    padding: 20px;
+}
+
+.dashboard .card {
+    display: block;
+    text-decoration: none;
+    color: black;
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.app-header {
+    background: linear-gradient(135deg,#4a6fa5,#6fb1fc);
+    color: white;
+    padding: 20px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+
+.quick-status {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 10px;
+}
+
+.status-card {
+    background: white;
+    padding: 15px;
+    width: 45%;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.status-card span {
+    font-weight: bold;
+    color: #4a6fa5;
+}
+
+.section-title {
+    margin-left: 20px;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 15px;
+}
+
+.app-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    font-size: 24px;
+}
+
+.app-card span {
+    display: block;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.app-card small {
+    color: gray;
+}
+
+.app-card:hover {
+    transform: scale(1.03);
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.login-card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.login-card h2 {
+    margin-bottom: 10px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    background: #f0f0f0;
+}
+
+.login-btn {
+    display: block;
+    margin-top: 15px;
+}
+
+.small-text {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.small-text span {
+    color: #4a6fa5;
+    cursor: pointer;
+}
+.profile-card {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.avatar {
+    font-size: 60px;
+    background: #f0f0f0;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: auto;
+    line-height: 80px;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    resize: none;
+}
+
+.settings {
+    margin: 15px 0;
+}
+
+#profileMsg {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+

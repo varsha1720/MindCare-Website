@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindCare Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="app-header">
+    <h2>🌿 MindCare</h2>
+    <p>Welcome back! Take care of your mind.</p>
+</header>
+
+<div class="quick-status">
+
+    <!-- MOOD -->
+    <div class="status-card">
+        <label>💙 Mood</label>
+        <select onchange="updateMood(this.value)">
+            <option>Good 😊</option>
+            <option>Okay 😐</option>
+            <option>Low 😔</option>
+        </select>
+        <p id="moodText">Good 😊</p>
+    </div>
+
+    <!-- STRESS -->
+    <div class="status-card">
+        <label>🧠 Stress</label>
+        <select onchange="updateStress(this.value)">
+            <option>Low</option>
+            <option>Moderate</option>
+            <option>High</option>
+        </select>
+        <p id="stressText">Low</p>
+    </div>
+
+</div>
+
+
+<h3 class="section-title">Explore</h3>
+
+<div class="app-grid">
+
+    <a href="resources.html" class="app-card">
+        📚
+        <span>Resources</span>
+        <small>Self-help & guides</small>
+    </a>
+
+    <a href="therapy.html" class="app-card">
+        🧑‍⚕️
+        <span>Therapy</span>
+        <small>Book a session</small>
+    </a>
+
+    <a href="support.html" class="app-card">
+        🤝
+        <span>Support</span>
+        <small>Peer groups</small>
+    </a>
+
+    <a href="selfcheck.html" class="app-card">
+    📝
+    <span>Self Check</span>
+    <small>Mental assessment</small>
+</a>
+
+<a href="emergency.html" class="app-card">
+    🚨
+    <span>Emergency Help</span>
+    <small>Immediate support</small>
+</a>
+
+<a href="profile.html" class="app-card">
+    👤
+    <span>Profile</span>
+    <small>Your details</small>
+</a>
+
+</div>
+
+</body>
+</html>

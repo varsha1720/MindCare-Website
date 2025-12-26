@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Self Check</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <h2>Self Mental Health Check</h2>
+    <p style="text-align:center;color:white;">Answer honestly for better support</p>
+</header>
+
+<div class="container">
+
+    <label>1. How often do you feel stressed?</label>
+    <select id="q1">
+        <option value="1">Rarely</option>
+        <option value="2">Sometimes</option>
+        <option value="3">Often</option>
+    </select>
+
+    <label>2. How is your sleep quality?</label>
+    <select id="q2">
+        <option value="1">Good</option>
+        <option value="2">Average</option>
+        <option value="3">Poor</option>
+    </select>
+
+    <label>3. Do you feel anxious or worried?</label>
+    <select id="q3">
+        <option value="1">Not at all</option>
+        <option value="2">Occasionally</option>
+        <option value="3">Frequently</option>
+    </select>
+
+    <label>4. How motivated do you feel daily?</label>
+    <select id="q4">
+        <option value="1">Highly motivated</option>
+        <option value="2">Somewhat motivated</option>
+        <option value="3">Not motivated</option>
+    </select>
+
+    <label>5. How connected do you feel with others?</label>
+    <select id="q5">
+        <option value="1">Very connected</option>
+        <option value="2">Somewhat connected</option>
+        <option value="3">Isolated</option>
+    </select>
+
+    <label>6. How is your focus and concentration?</label>
+    <select id="q6">
+        <option value="1">Good</option>
+        <option value="2">Average</option>
+        <option value="3">Poor</option>
+    </select>
+
+    <button onclick="selfCheckResult()">View Result</button>
+
+    <p id="selfResult"></p>
+
+    <a href="dashboard.html" class="btn">⬅ Back to Dashboard</a>
+</div>
+
+</body>
+</html>
